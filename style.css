@@ -1,0 +1,792 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: inter;
+    src: url("./assets/fonte/Inter-VariableFont_opsz\,wght.ttf");
+}       
+.menu{ 
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+}
+.caixa-pesquisa{
+    border: none;
+
+}
+
+#barra-pesquisa{
+    padding: 8px;
+    width: 250px;
+    border: none;
+
+}
+
+.logo-pesquisa{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 500px;
+    align-items: center;
+}
+
+.menu-lista{ 
+    display: flex;
+    width: 500px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 11px;
+    
+}
+li a{
+    font-family: inter;
+    text-decoration: none;
+    color: black;
+
+}
+li {
+    list-style: none;
+}
+.caixa-login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.texto-login{
+    color: white;
+    font-size: 12px;
+    border: none;
+    background-color: #EB662B;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 200px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+.texto-login:hover{
+    transform: scale(110%);
+}
+
+.banner{
+    background-image: url("./assets/img/banner.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    width: 1800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 15px;
+}
+
+.section-center{
+display: flex;
+justify-content: center; 
+
+}
+
+.caixa-titulo-banner{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.titulo-banner{
+    color: white;
+    font-size: 40px;
+    font-family: inter;
+    font-weight: bold;
+    font-size: 60px;
+    padding: 10px;
+}
+.texto-banner{
+    color: white;
+    font-size: 15px;
+    font-family: inter;
+    padding: 10px;
+}
+.opcoes-pesquisa{
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px  ;
+    border-radius: 15px;
+}
+.quadrado{
+    border: 1px solid lightgrey;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+}
+.onde{
+    display: flex;
+    flex-direction: row;    
+}
+.quando{
+    display: flex;
+    flex-direction: row;    
+}
+.tipo{
+    display: flex;
+    flex-direction: row;    
+}
+.caixa-subtexto-banner{
+    padding: 10px;
+}
+.btn-search{
+    background-color: #EB662B;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    width: 130px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+.btn-search:hover{
+    transform: scale(110%);
+
+}
+
+
+.caixa-elementos-banner{
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.titulo-primario{
+    
+    font-family: inter;
+    font-weight: bold;
+    font-size: 25px;
+    display: flex;
+
+    
+
+}
+.bi{
+    color: #EB662B;
+    font-size: 60px;
+}
+.titulo-qualidades{
+    
+    font-family: inter;
+    font-weight: bold;
+    font-size: 25px;
+}
+.texto-qualidades{
+    margin-top: 15px;
+    font-family: inter;
+    font-size: 17px;
+    width: 250px;
+    display: flex;
+    justify-content: center;
+}
+
+.caixa-qualidades{
+    margin-top: 50px ;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 80px;
+}
+.caixa-destinos{
+    margin-top: 50px ;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 1320px;
+
+
+}
+.destinos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 135px;
+    height: 200px;
+    gap: px;
+    
+}
+
+.img-destinos{
+    width: 130px;
+    height: 130px;
+    transition: all 0.2s ease-in-out
+}
+.img-destinos:hover{
+    width: 150px;
+    height: 150px;
+}
+.section-mid{
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.section-low{
+    
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.dercerto{
+    width: 1320px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+.deucerto{
+    width: 1320px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+.card-popular{
+    border: 1px solid lightgray;
+    width: 300px;
+    height: 380px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    transition: all 0.1s ease-in-out;
+    cursor: pointer;
+}
+.card-popular:hover{
+    transform: scale(105%);
+}
+.img-popular{
+    width: 300px;
+    height: 200px;
+}
+
+.section-bottom{ 
+    
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.continuacerto{
+    width: 1320px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+
+hr{
+    display: flex;
+    justify-content: center;
+    width: 270px;
+    
+}
+
+.subtexo-card{
+    font-family: inter;
+    font-size: 12px;
+}
+
+.bottom-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+    
+}
+
+.caixa-texto-card{
+    height: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.localidade-card{
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
+
+}
+.preco-card{
+    font-weight: bold;
+    font-family: inter;
+    font-size: 14px;
+}
+.caixa-preco{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+}
+.caixa-cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 820px;
+    margin-top: 80px;
+    
+}
+.titulo-card{
+    font-family: inter;
+    font-size: 16px;
+    width: 290px;
+    font-weight: bold;
+
+}
+.texto-localidade-card{
+    font-family: inter;
+    font-size: 12px;
+    color: darkgrey;
+    width: 110px;
+    display: flex;
+    justify-content: center;
+}
+.section-desconto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+.caixa-descontos{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.caixa-titulo-descontos{
+    width: 350px;
+}
+.texto-titulo-descontos{
+    font-family: inter;
+    font-size: 40px;
+    font-weight: bold;
+}
+.desconto-span{
+    font-family: inter;
+    font-size: 40px;
+    color: #EB662B;
+}
+.subtitulo-descontos{
+    font-family: inter;
+    font-size: 15px;
+}
+.btn-descontos{
+    border: none;
+    background-color: #EB662B;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 150px;
+    height: 50px;
+    font-size: 15px;
+    padding: 10px;
+    margin-top: 30px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+.btn-descontos:hover{
+    transform: scale(110%);
+}
+.titulo-pesquisa{
+    font-family: inter;
+    font-size: 14px;
+}
+.texto-pesquisa{
+    font-family: inter;
+    color: darkgrey;
+    font-size: 12px;
+}
+.texto-pesquisa-data{
+    font-family: inter;
+    font-size: 12px;
+}
+.caixa-descontos{
+    background-image: url("./assets/img/banner-descontos.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1530px;
+    height: 600px;
+    display: flex;
+    margin-top: 150px;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    border-radius: 15px;
+}
+.textos-desconto{
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+}
+.caixa-img-descontos{
+    width: 750px;
+    height: 600px;
+}
+.img-descontos{
+    width: 750px;
+    height: 600px;
+    border-radius: 15px;
+}
+.veja-tudo{
+    font-family: inter;
+    font-size: 15px;
+    color: #05073C;
+}
+.estrutura-titulo{
+    width: 1320px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.section-reviews{
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.caixa-reviews{
+    background-image: url("./assets/img/banner-reviews.png");
+    width: 100%;
+    height: 871px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.titulo-reviews{
+    font-family: inter;
+    font-size: 30px;
+    font-weight: bold;
+}
+.img-review{
+    padding:50px;
+}
+.texto-reviews{
+    font-family: inter;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.subtitulo-reviews{
+    color: #EB662B;
+    padding: 20px;
+    font-size: 18px;
+}
+.texto-subtitulo-reviews{
+    font-size: 20px;
+    width: 600px;
+    text-align: center;
+}
+.usuario{
+    font-weight: bold;
+}
+.texto-usuario{
+    font-family: inter;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    font-size: 14px;
+}
+.grupo-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+   
+    width: 100%;
+    gap: 15px;
+}
+.caixa-cards-top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+.card-popular-top{
+    border: 1px solid lightgray;
+    background-color: white;
+    width: 300px;
+    height: 380px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    transition: all 0.1s ease-in-out;
+    cursor: pointer;
+}
+.card-popular-top:hover{
+    transform: scale(110%);
+}
+
+.grupo-card-top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+}
+.section-bottom-top{ 
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.fundo-top-card{
+    background-color: #f5f5f5;
+    border-radius: 15px;
+    width: 1530px;
+    height: 767px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column
+}
+.section-banner-telefone{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.caixa-banner-telefone{
+    background-image: url(./assets/img/banner-telefone.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 1530px;
+    height: 514px;
+}
+.titulo-telefone{
+    color: white;
+    font-family: inter;
+    font-size: 40px;
+    width: 365px;
+    font-weight: bold;
+    
+    
+}
+.texto-telefone{
+    color: white;
+    font-family: inter;
+    font-size: 13px;
+    width: 313px;
+    margin-top: 20px;
+
+}
+.texto-email-telefone{
+    color: white;
+    font-family: inter;
+    font-size: 16px;
+    margin-top: 20px;
+}
+.caixa-pesquisa-telefone{
+    width: 350px;
+    height: 30px;
+    border-radius: 12px;
+    border: none;
+    margin-top: 15px; 
+    padding: 15px;
+}
+.btn-telefone{
+    width: 106px;
+    height: 60px;
+    border-radius: 12px;
+    border: none;
+    color: #4A43C4;
+    cursor: pointer;
+    background-color: white;
+}
+.btn-telefone:hover{
+    transition: all 0,5s ease-in-out;
+    background-color: rgb(219, 219, 219);
+}
+.caixa-inputs-telefone{
+
+    width: 100%;
+}
+.caixa-texto-telefone{
+
+    width: 600px;
+    padding: 90px;
+}
+.section-travel{
+    display: flex;
+    justify-content: center;
+}
+.caixa-travel{
+    display: flex;
+    flex-direction: column;
+    width: 1320px;
+    margin-top: 60px;
+}
+.caixa-img-travel{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 60px;
+}
+.textos-travel{
+    display: flex;
+    flex-direction: column
+}
+.sobre-travels{
+    font-family: inter;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.texto-data-travels{
+    font-family: inter;
+    font-size: 13px;
+}
+.texto-by-travels{
+    font-family: inter;
+    font-size: 13px;
+}
+.data-by-travels{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 15px;
+}
+footer{
+    display: flex;
+    justify-content: center;
+}
+.caixa-footer{
+    background-image: url("./assets/img/footer.png");
+    background-repeat: repeat;
+    background-size: cover;
+    width: 1800px;
+    height: 655px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.linha-footer{
+    border: none;
+    background-color: #EB662B;
+    width: 1290px;
+    height: 1px;
+    margin-top: 60px;
+}
+.caixa-info-footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 1320px;
+    margin-top: 60px;
+}
+.caixa-footer-numero{
+    display: flex;
+    justify-content: space-between;
+    font-family: inter;
+    width: 1000px;
+    font-weight: bold;
+    font-size: 19px;
+}
+.numero{
+    color: #EB662B;
+}
+.contact{
+    font-family: inter;
+}
+.titulo-info-footer{
+    font-family: inter;
+    font-size: 19px;
+    font-weight: bold;
+}
+.texto-info-footer-contact{
+    font-family: inter;
+    font-size: 14px;
+   
+}
+.texto-info-footer{
+    font-family: inter;
+    font-size: 14px;
+}
+.company{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.support{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.newsletter{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.pesquisa-email{
+    border-radius: 15px;
+    border: 1px solid #E7E6E6;
+    background-color: white;
+    width: 300px;
+    height: 40px;
+    padding: 10px;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.rodape{
+    display: flex;
+    flex-direction: row;
+    width: 1500px;
+    font-family: inter;
+    font-size: 14px;
+    padding: 15px;
+    justify-content: space-between;
+    align-items: center;
+}
